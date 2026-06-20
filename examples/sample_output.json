@@ -1,0 +1,114 @@
+{
+  "brand": "Glossier",
+  "overall_score": 87.7,
+  "grade": "B",
+  "platforms": [
+    {
+      "platform": "instagram",
+      "handle": "glossier",
+      "overall_score": 83.2,
+      "data_available": true,
+      "warning": null,
+      "categories": [
+        {
+          "name": "Bio Quality",
+          "score": 94.0,
+          "weight": 25,
+          "details": {
+            "length": 86,
+            "has_cta": true,
+            "has_link": true
+          },
+          "recommendations": []
+        },
+        {
+          "name": "Post Frequency",
+          "score": 100.0,
+          "weight": 20,
+          "details": {
+            "posts_last_30_days": 14,
+            "posts_per_week": 3.27
+          },
+          "recommendations": []
+        },
+        {
+          "name": "Engagement Rate",
+          "score": 55.0,
+          "weight": 30,
+          "details": {
+            "estimated_engagement_rate_pct": 1.33
+          },
+          "recommendations": [
+            "Engagement is decent but below the 3-6% range typical of healthy brand accounts \u2014 experiment with more direct questions/polls in captions."
+          ]
+        },
+        {
+          "name": "Hashtag Analysis",
+          "score": 88.0,
+          "weight": 15,
+          "details": {
+            "avg_hashtags_per_post": 3.0
+          },
+          "recommendations": []
+        },
+        {
+          "name": "Handle Consistency",
+          "score": 100.0,
+          "weight": 10,
+          "details": {
+            "username": "glossier",
+            "compared_against": true
+          },
+          "recommendations": []
+        }
+      ]
+    },
+    {
+      "platform": "linkedin",
+      "handle": "glossier",
+      "overall_score": 92.2,
+      "data_available": true,
+      "warning": null,
+      "categories": [
+        {
+          "name": "About Completeness",
+          "score": 94.0,
+          "weight": 30,
+          "details": {
+            "length": 220,
+            "has_website": true
+          },
+          "recommendations": []
+        },
+        {
+          "name": "Post Frequency",
+          "score": 100.0,
+          "weight": 20,
+          "details": {
+            "posts_last_30_days": 5,
+            "posts_per_week": 1.17
+          },
+          "recommendations": []
+        },
+        {
+          "name": "Follower Tier",
+          "score": 70.0,
+          "weight": 20,
+          "details": {
+            "followers": 6200
+          },
+          "recommendations": []
+        },
+        {
+          "name": "CTA Present",
+          "score": 100.0,
+          "weight": 30,
+          "details": {
+            "has_cta": true
+          },
+          "recommendations": []
+        }
+      ]
+    }
+  ]
+}
