@@ -186,5 +186,5 @@ MIT — see [LICENSE](LICENSE).
 ---
 
 <p align="center">
-  Powered by <a href="https://www.facebook.com/Marshmallow.Projects">Marshmallow.Projects</a> — Digital Marketing Services
+  Powered by <a href="https://www.facebook.com/Marshmallow.Projects">Marshmallow.Projects</a> — Business Infrastructure Company | Digital Marketing Services
 </p>
